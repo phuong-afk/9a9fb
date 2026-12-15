@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OUR TEAM PRO</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    padding: 45px 20px;
+    color: white;
+    background: #050510;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -50%;
+    background: conic-gradient(
+        transparent,
+        #742cff44,
+        transparent,
+        #00eaff33,
+        transparent,
+        #ff00aa33
+    );
+    animation: rotate 12s linear infinite;
+    z-index: -1;
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+header {
+    text-align: center;
+    margin-bottom: 55px;
+    animation: appear 1s ease;
+}
+
+header h1 {
+    font-size: clamp(35px, 8vw, 60px);
+    letter-spacing: 8px;
+    background: linear-gradient(90deg,#00eaff,#a855f7,#ff00a8,#00eaff);
+    background-size: 300%;
+    color: transparent;
+    background-clip: text;
+    animation: rainbow 5s linear infinite;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 15px;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+@keyframes rainbow {
+    to { background-position: 300%; }
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.member {
+    position: relative;
+    padding: 35px 15px;
+    border-radius: 22px;
+    background: #101124;
+    text-align: center;
+    overflow: hidden;
+    isolation: isolate;
+    animation: appear .8s ease backwards;
+    transition: .4s;
+}
+
+.member:nth-child(2) { animation-delay: .15s; }
+.member:nth-child(3) { animation-delay: .3s; }
+.member:nth-child(4) { animation-delay: .45s; }
+.member:nth-child(5) { animation-delay: .6s; }
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.member::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    z-index: -2;
+    background: conic-gradient(
+        #00eaff,
+        #8b5cf6,
+        #ff00a8,
+        #00eaff
+    );
+    animation: rotate 4s linear infinite;
+}
+
+.member::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    border-radius: 20px;
+    background: #101124;
+    z-index: -1;
+}
+
+.member:hover {
+    transform: translateY(-13px) scale(1.03);
+    box-shadow: 0 0 35px #8b5cf688;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #a855f7;
+    box-shadow: 0 0 25px #a855f7;
+    transition: .5s;
+}
+
+.member:hover .avatar {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 35px #00eaff;
+}
+
+h2 {
+    margin-top: 22px;
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.role {
+    display: inline-block;
+    margin-top: 13px;
+    padding: 7px 16px;
+    border-radius: 20px;
+    background: #8b5cf633;
+    color: #00eaff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.description {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+.number {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    color: #777;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 65px;
+    color: #777;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+footer span {
+    color: #00eaff;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>9a9</h1>
+    <p>✦ 5 thằng làm nên tên tuổi 9a9✦</p>
+</header>
+
+<div class="team">
+
+<div class="member">
+    <span class="number">01</span>
+    <img class="avatar" src="phuong.jpg">
+    <h2>PHƯƠNG ĐZ</h2>
+    <div class="role">👑 VUA</div>
+    <p class="description">thủ môn vip pro</p>
+</div>
+
+<div class="member">
+    <span class="number">02</span>
+    <img class="avatar" src="long.jpg">
+    <h2>KU LONG</h2>
+    <div class="role">⚡ tiền đạo</div>
+    <p class="description">thợ săn bàn</p>
+</div>
+
+<div class="member">
+    <span class="number">03</span>
+    <img class="avatar" src="khoa.jpg">
+    <h2>KHOA</h2>
+    <div class="role">💎 hậu vệ</div>
+    <p class="description">bay lên húc địch</p>
+</div>
+
+<div class="member">
+    <span class="number">04</span>
+    <img class="avatar" src="baohuy.jpg">
+    <h2>BẢO HUY</h2>
+    <div class="role">🔥 hậu vệ</div>
+    <p class="description">húc địch, phá bóng</p>
+</div>
+
+<div class="member">
+    <span class="number">05</span>
+    <img class="avatar" src="tien.jpg">
+    <h2>TIẾN</h2>
+    <div class="role">🌟 tiền đạo</div>
+    <p class="description">cướp bóng</p>
+</div>
+
+</div>
+
+<footer>
+    © 2026 <span>9a9</span> · CÂN HẾT
+</footer>
+
+</body>
+</html>
+    
